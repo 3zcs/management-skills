@@ -1,59 +1,74 @@
-# Strategy process (Execution, ch. 7–8)
+# Drafting a team strategy
 
-A strategy wins the customer's preference, builds an advantage, and must be executable. Strategies fail because they ignore the "how" (p. 178).
+Use this when the leader asks to draft, fix or explain a strategy for their team or department. The leader
+leads and owns it; the people who will execute it build the substance with them (pp. 185–187).
 
-## One-page strategy template (pp. 182–185)
+## In the team system
 
-```
-TEAM STRATEGY — <period>
-Where are we now?      <2–3 lines, honest>
-Where are we going?    <2–3 lines>
-How we get there — building blocks (3–6):
-  1. <key move>
-     Assumption: <what must be true>   If wrong: <backup>
-     Author: <name>   People/skills needed: <gap?>
-     Measures: <1–3 numbers>   Milestones: <quarter / year>
-  2. ...
-Critical issues (4–5): ...
-Cost / risks / how we adjust: ...
-```
-Test: can the user explain it in 20 minutes in plain words? If it feels too complex, keep thinking (p. 185).
+Where the system has a strategy module, the strategy is one page per department per year. Its **building
+blocks are areas**: each block is an area with an assumption, a backup plan, an owner, the skills needed, a
+capability score (1 to 10) with a plan (train, hire or partner), and a horizon (this quarter, this year,
+multi-year). A block's work is that area's projects and tasks. Measures belong to blocks, checkpoints are per
+block per quarter, and the nine questions are answered on the strategy itself. Read it with `get_strategy`,
+`get_operating_plan` and `get_unlinked_work`. Blocks, assumptions and text are edited by the leader in the app;
+don't write them.
 
-## Who builds it (pp. 185–187)
-The user leads and owns it. The people who will execute build the substance with him. Steps: agree critical issues first → draft → review with the team before it goes up. My suggestion: keep the first draft rough and say openly it's meant to change.
+## The shape
 
-## Nine questions every plan answers (pp. 188–205)
-1. External environment: state outside assumptions openly; spot change early (p. 189).
-2. Customers and markets: who really decides, and have we talked to them? ("How many engineers did you talk to?" p. 190)
-3. Profitable growth: name the path and each obstacle; prove it small first (GE Medical, pp. 191–193).
-4. Competition: new rivals, how they'll react, don't freeze before a giant (pp. 193–195).
-5. Can we execute? Rate each needed capability 1–10; a six isn't enough → train, hire or partner (pp. 195–197).
-6. Short vs long term: split into quarter / year / few years; short wins fund the journey; fill the "bathtub" (Jerry, pp. 198–200).
-7. Milestones: the test of whether the strategy works; repeated misses → question the strategy (pp. 197–198).
-8. Critical issues: 4–5 that could sink the year, including "unmentionable" ones (pp. 201–203).
-9. Sustainable value: what value do we deliver and how do we prove it in numbers? (pp. 204–205)
+- **One page.** Every strategy boils down to six or fewer key concepts and actions (p. 182).
+- **3 to 6 building blocks**, each a key move, e.g. "cut ad hoc work by X", "deliver product Y", "build skill Z".
+- **A measure for each block**, so the leader can report in numbers.
+- **Three questions answered:** where are we now, where are we going, how will we get there; plus what it
+  costs, what could go wrong and how we'll adjust (pp. 184–185).
+- **The 20-minute test.** It can be explained in 20 minutes, in plain words, on one page. If it feels too
+  complex, keep thinking until it's simple (p. 185).
+- **Inside the walls.** A team's strategy fits inside the company's: which businesses we are in and which we
+  are not (pp. 183–184). For a team, the manager's priorities are the frame.
 
-## Ideas first, numbers second (pp. 205–206)
-Decide the few key moves, then attach a few measures to each. Example (skill author's): idea "Stop building products nobody uses" → % of features validated with real users before build (~80%); usage 30 days after launch; hours spent on dropped/unused features.
+## Test every block
 
-## Challenge questions for every block (skill author's note)
-- "What are we assuming?"
-- "What could go wrong, and what's our backup?"
-(The AT&T lesson: every block rested on an untested assumption, no backup, pp. 179–181.)
+- **What are we assuming, and what if it's wrong?** Untested assumptions with no backup plan sank a big bet
+  (pp. 180–181).
+- **What could go wrong, and what's our backup?**
+- **Do we have the people to do it?** Rate each needed capability from 1 to 10; a six isn't enough, so train,
+  hire or partner to get to ten (pp. 195–197). If a skill is missing, get it first or don't do it; don't let a
+  persuasive pitch beat realism (p. 220).
 
-## Fix the process, not each problem (p. 255)
-For recurring ad hoc requests: one intake point, a quick check against priorities, a clear "not now".
+## How to build it
 
-## Strategy REVIEW checklist (ch. 8)
-- No slide decks: one page, a few trend numbers, real debate (pp. 207–208).
-- New ideas, not last year's plan again (p. 208).
-- Did people do what they said last time?
-- Use the review to judge and coach people: who thinks strategically?
-- Five questions (pp. 209–218):
-  1. How well do we know the competition (now and next)?
-  2. Do we really have the capability? Are our people right for the new game?
-  3. Focused or scattered? Too many fronts? Don't lose the core that funds the rest.
-  4. Right ideas? Four checks, then decide (time-box debate): fits market reality, fits capability, not more than we can handle, delivers value. Fund the best 2 of 4; don't start 4 and starve them (pp. 214–217).
-  5. Linked to people and operations? Every item has an owner, resources and a quarterly action, otherwise it's a wish.
-- Lacking a skill? Get it first or don't do it; don't let a persuasive pitch beat realism (p. 220). Author: this is missed most in R&D.
-- Follow-up: short bullet list of what we'll achieve, owner and date; check against it next review (owner prefers this to a formal letter).
+1. Agree the critical issues first, then build the plan, then review it with the team before it goes up
+   (pp. 185–187).
+2. Start from the plan's goals: what do we want to get done, and which critical issues must we understand
+   better? (p. 188)
+3. The leader may write the rough first draft and say openly it is meant to change (p. 228).
+4. **Ideas first, numbers second.** Decide the few key moves, then attach a few measures to each that prove it
+   works, and review them as milestones. No five-year spreadsheets (pp. 205–206).
+   Example: idea "stop building features nobody uses" → measures: share of new features checked with real users
+   before building; use of each feature 30 days after launch; hours spent on dropped features.
+
+## The nine questions (pp. 188–205)
+
+Ask them while writing. The team system stores the answers under these nine headings.
+
+1. **External environment.** What is changing around us that we can't control? State outside assumptions
+   openly; winners spot change early (p. 189).
+2. **Customers and markets.** Who really decides to buy or use, and have we talked to them? Look outside-in
+   (pp. 190–191).
+3. **Growth path and blockers.** Name the growth path and remove each obstacle; prove it small first; segments
+   each need their own approach (pp. 191–193).
+4. **Competition.** Who else does this, what are they doing now and next, and how will they react to our moves?
+   Don't freeze in fear of a giant either (pp. 193–195).
+5. **Can we execute it?** Rate each capability 1 to 10 (pp. 195–197).
+6. **Short term vs long term.** Split it into quarter, year and multi-year chunks; short-term wins pay for the
+   journey. Explain how the gap is filled before a long bet pays off (pp. 198–200).
+7. **Milestones.** They test whether the strategy works. If we keep missing them, question the strategy itself.
+   Check it regularly, not once a year (pp. 197–198).
+8. **Critical issues.** Name the 4 to 5 issues that could sink the year, including the ones nobody mentions;
+   agree them before the review and start with them (pp. 201–203). The team can raise them in 1:1s.
+9. **Value, and how we prove it.** Know the drivers; for a team: what value do we deliver, and how do we show it
+   in numbers? (pp. 204–205)
+
+## Keep it alive
+
+Review and refine it as reality pushes back, a few times a year (p. 183). The team that built it owns it and
+tests it against reality, unlike a document on a shelf (pp. 197–198).

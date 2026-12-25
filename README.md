@@ -4,7 +4,7 @@ Two [Agent Skills](https://agentskills.io/specification) that turn classic manag
 
 | Skill | Based on | Use it for |
 |---|---|---|
-| [`execution-coach`](skills/execution-coach/SKILL.md) | *Execution: The Discipline of Getting Things Done*, Larry Bossidy & Ram Charan | Performance reviews, one-page team strategy, one-year operating plan with quarterly checkpoints, 1-1s on critical issues, and auditing your team system ("what are we missing today?") |
+| [`execution-coach`](skills/execution-coach/SKILL.md) | *Execution: The Discipline of Getting Things Done*, Larry Bossidy & Ram Charan | Team check-ins (what we have, what we're missing, what to do), meeting follow-up, performance reviews, one-page team strategy, one-year operating plan with quarterly checkpoints, 1-1s on critical issues |
 | [`team-topologies-advisor`](skills/team-topologies-advisor/SKILL.md) | *Team Topologies* (2nd ed.), Matthew Skelton & Manuel Pais | Team interaction maps, cognitive-load checks, choosing interaction modes, async teams, shielding a team from shifting priorities, running a tooling team as a platform, SPACE-style 1-1s, weekly update to your boss |
 
 They're written for **team leads and middle managers**, not CEOs: practical, short, and candid. Every recommendation cites the book page, and the skill's own suggestions are labelled as such.
@@ -43,25 +43,16 @@ cp -R management-skills/skills/* ~/.codex/skills/
 
 ## Connect your team system (optional)
 
-`execution-coach/references/coach-checks.md` lists checks in generic terms. To run them against real data, add a data map at the end of that file:
-```
-## Data map
-| Data | Tool / endpoint | Key fields |
-| Meeting notes | <tool> | decisions, owners, due dates |
-| Tasks | <tool> | owner, status, due, linked goal |
-| Goals / priorities | <tool> | ... |
-| Team members / structure | <tool> | ... |
-| Reviews / feedback | <tool> | ... |
-```
-Checks without data are skipped. Keep sensitive data (retention, succession, comparisons) restricted to managers, ideally enforced in the system's permissions, not just the prompt.
+`execution-coach` reads your team system through its MCP tools. The table "Where the data lives" in `execution-coach/SKILL.md` lists the tool names it looks for (`get_tasks`, `list_meetings`, `get_areas`, `get_team_overview`, ...); if yours are named differently, edit that table. The checks themselves are in `references/checks.md`, each with what to look for in the data and the book page.
+
+Checks without data are skipped, and the coach says which ones it couldn't run. It is read-only by default and changes nothing without your yes. Keep sensitive data (retention, succession, comparisons) restricted to managers, ideally enforced in the system's permissions, not just the prompt.
 
 ## Structure
 ```
 skills/
   execution-coach/
     SKILL.md
-    references/ people-process · strategy · strategy-plan-review · operations
-                leader-behaviours · coach-checks · user-context (template)
+    references/ checks · strategy · reviews · people · user-context (template)
   team-topologies-advisor/
     SKILL.md
     references/ model · playbooks · user-context (template)
