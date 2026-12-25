@@ -18,6 +18,8 @@ They're written for **team leads and middle managers**, not CEOs: practical, sho
 
 ## Install
 
+In the Claude app or claude.ai: download the skill's zip from the [latest release](https://github.com/3zcs/management-skills/releases/latest), then upload it in Claude's settings where you add skills.
+
 With the [skills CLI](https://github.com/vercel-labs/skills):
 ```bash
 npx skills add 3zcs/management-skills
